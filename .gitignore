@@ -1,0 +1,29 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset - Do not upload
+data/
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+# Intermediate duplicate analysis outputs
+conflict_contact_sheet.jpg
+conflicting_duplicates.csv
+crop1_crop2_duplicates.csv
+duplicate_label_analysis.csv
+
