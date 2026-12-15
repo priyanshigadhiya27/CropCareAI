@@ -27,3 +27,16 @@ conflicting_duplicates.csv
 crop1_crop2_duplicates.csv
 duplicate_label_analysis.csv
 
+# Node / React
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# Environment variables (secrets)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
